@@ -104,7 +104,7 @@ Full-stack web developer from **Tangier, Morocco**, and a **Solicode Tanger** gr
 | :--- | :--- | :--- |
 | **[Blog des Lauréats](https://github.com/elfaquihiayoub/blog-des-laureats)** | Platform where verified Solicode graduates share their experience, learners find guidance for internships and jobs, and recruiters discover talent. Built sprint by sprint with a full Scrum backlog. | Laravel · Alpine.js · Tailwind CSS · MySQL |
 | **[Library Management System](https://github.com/elfaquihiayoub/mobile-projet-fil-rouge)** | Admin dashboard for a library: members, shelves, books, loans and returns, with business rules like max 3 books per member and no double loans. Latest version framed in Sprint 0 with Laravel and Alpine.js. | Laravel · Alpine.js · Tailwind CSS · Preline UI · MySQL |
-| **[Veille Technologique](https://github.com/elfaquihiayoub/-veille-technologique-)** | My technology-watch notes on full-stack web development topics. | Research · HTML |
+| **[Hidden Spots Finder](https://github.com/elfaquihiayoub/hidden-spots)** | Community app to discover and share lesser-known places in Morocco: publish spots with photos and coordinates, live search, favorites and star reviews. Upgraded with a modern UI and professional documentation. | Native PHP OOP · MySQL · Tailwind CSS · Preline UI |
 
 ### How I work
 
