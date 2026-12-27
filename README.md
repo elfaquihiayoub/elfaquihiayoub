@@ -8,6 +8,18 @@
 <img src="https://img.shields.io/badge/Open_to-Junior_Full--Stack_%26_Digital_Project_Roles-0f766e?style=flat-square" alt="Open to junior full-stack and digital project roles" />
 <img src="https://img.shields.io/badge/Solicode_Tanger-Graduate-1e3a5f?style=flat-square" alt="Solicode Tanger graduate" />
 
+<br/>
+
+<a href="https://github.com/elfaquihiayoub">
+  <img src="https://img.shields.io/badge/GitHub-@elfaquihiayoub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile of elfaquihiayoub" />
+</a>
+<a href="mailto:elfaquihi.ayoub@gmail.com">
+  <img src="https://img.shields.io/badge/Email-elfaquihi.ayoub%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ayoub Elfaquihi" />
+</a>
+<a href="https://www.linkedin.com/in/ayoub-fh-8ba568374/">
+  <img src="https://img.shields.io/badge/LinkedIn-AYOUB_FH-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: AYOUB FH" />
+</a>
+
 </div>
 
 ### About me
@@ -105,16 +117,6 @@ Full-stack web developer from **Tangier, Morocco**, and a **Solicode Tanger** gr
 ---
 
 **Let's build something useful.**
-
-<a href="https://github.com/elfaquihiayoub">
-  <img src="https://img.shields.io/badge/GitHub-@elfaquihiayoub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile of elfaquihiayoub" />
-</a>
-<a href="mailto:elfaquihi.ayoub@gmail.com">
-  <img src="https://img.shields.io/badge/Email-elfaquihi.ayoub%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ayoub Elfaquihi" />
-</a>
-<a href="https://www.linkedin.com/in/ayoub-fh-8ba568374/">
-  <img src="https://img.shields.io/badge/LinkedIn-AYOUB_FH-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: AYOUB FH" />
-</a>
 
 <sub>Tangier, Morocco · Open to junior full-stack and digital project opportunities</sub>
 
