@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Ayoub Elfaquihi — Full-Stack Web Developer based in Tangier, Morocco" />
+<img src="./assets/header.svg" width="100%" alt="Ayoub Elfaquihi — Junior Full-Stack Web and Mobile Developer, Event Deputy Leader, based in Tangier, Morocco" />
 
 <br/>
 
@@ -28,9 +28,19 @@
 Full-stack web developer from **Tangier, Morocco**, and a **Solicode Tanger** graduate. I build practical web applications with **Laravel, native PHP and MySQL**, frontends with **Tailwind CSS, Preline UI and Alpine.js**, and mobile apps with **Kotlin for Android**, and I care about the product side too: understanding users, organising work with Agile/Scrum, and shipping something genuinely useful.
 
 - 🔭 Currently building **[Blog des Lauréats](https://github.com/elfaquihiayoub/blog-des-laureats)** — a platform connecting Solicode learners, graduates, recruiters and trainers
+- 🤝 **Event Deputy Leader** for **SOLIWAYS 2027** and **IT Wave 2026** — leadership and decision-making for tech events in Tangier
 - 🌱 Always learning: cleaner architecture, better UX, and stronger software engineering habits
 - 🎯 Interested in projects with real impact, especially for learners and young professionals in Morocco
 - 📍 Based in Tangier, Morocco
+
+### Community & leadership
+
+Beyond code, I help lead tech events in Tangier. As an **Event Deputy Leader**, I take responsibility for leadership, decision-making, and making sure everything runs well.
+
+| Event | Role | What it is |
+| :--- | :--- | :--- |
+| **[SOLIWAYS 2027](https://www.soli-ways.online/en)** | Event Deputy Leader | Four-day IT event and web hackathon at SOLICODE Tangier — workshops, a jobs & internships forum, talks, and a team hackathon. |
+| **[IT Wave 2026](https://www.it-wave.online)** | Event Deputy Leader | Tech event in Tangier connecting students and young professionals with industry leaders and career opportunities in IT. |
 
 ### Tech stack
 
