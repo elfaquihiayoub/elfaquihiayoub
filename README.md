@@ -9,6 +9,7 @@
 <img src="https://img.shields.io/badge/Solicode_Tanger-Graduate-1e3a5f?style=flat-square" alt="Solicode Tanger graduate" />
 
 <br/>
+<br/>
 
 <a href="https://github.com/elfaquihiayoub">
   <img src="https://img.shields.io/badge/GitHub-@elfaquihiayoub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile of elfaquihiayoub" />
