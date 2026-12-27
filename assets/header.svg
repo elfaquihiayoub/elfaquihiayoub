@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Ayoub Elfaquihi — Full-Stack Web Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0e2a3f"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect x="720" y="0" width="480" height="340" fill="url(#dots)"/>
+  <circle cx="1055" cy="55" r="150" fill="none" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="1055" cy="55" r="105" fill="none" stroke="#2dd4bf" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="1120" cy="300" r="120" fill="#22d3ee" opacity="0.08"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="64" y="48" width="472" height="34" rx="17" fill="#ffffff" opacity="0.10"/>
+    <circle cx="88" cy="65" r="6" fill="#2dd4bf"/>
+    <text x="106" y="71" font-size="16" font-weight="700" letter-spacing="2.5" fill="#cffafe">TANGIER, MOROCCO · OPEN TO WORK</text>
+
+    <text x="64" y="158" font-size="66" font-weight="800" fill="#ffffff">Ayoub Elfaquihi</text>
+    <text x="66" y="205" font-size="30" font-weight="600" fill="#a5f3fc">Full-Stack Web Developer</text>
+
+    <rect x="66" y="230" width="92" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="66" y="275" font-size="21" fill="#e2e8f0">Laravel · PHP · MySQL · Alpine.js · Tailwind CSS</text>
+    <text x="66" y="306" font-size="18" fill="#94a3b8">Building practical web products with real impact.</text>
+
+    <g transform="translate(925 105)">
+      <rect width="150" height="150" rx="34" fill="#ffffff" opacity="0.10"/>
+      <rect x="1" y="1" width="148" height="148" rx="33" fill="none" stroke="#67e8f9" stroke-opacity="0.45" stroke-width="2"/>
+      <text x="75" y="82" text-anchor="middle" font-size="54" font-weight="800" fill="#ffffff">AF</text>
+      <text x="75" y="116" text-anchor="middle" font-size="24" font-weight="700" fill="#67e8f9">&lt;/&gt;</text>
+    </g>
+  </g>
+</svg>
