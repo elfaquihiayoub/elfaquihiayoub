@@ -1,238 +1,241 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Ayoub Elfaquihi — Junior Full-Stack Web and Mobile Developer, Event Deputy Leader">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Ayoub Elfaquihi — Junior Full-Stack Web Developer, Mobile Developer, Event Deputy Leader. Think. Build. Deliver.">
+  <title>Ayoub Elfaquihi</title>
+  <desc>Animated GitHub profile banner for Ayoub Elfaquihi, Tangier, Morocco. Roles rotate between Junior Full-Stack Web Developer, Mobile Developer Kotlin and Android, and Event Deputy Leader SOLIWAYS and IT Wave.</desc>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070d1a"/>
-      <stop offset="0.5" stop-color="#0a1e33"/>
-      <stop offset="1" stop-color="#07333d"/>
-    </linearGradient>
-    <radialGradient id="auroraCyan" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="auroraViolet" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="auroraTeal" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.65"/>
-      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.35" stop-color="#cffafe"/>
-      <stop offset="0.55" stop-color="#22d3ee"/>
-      <stop offset="0.75" stop-color="#2dd4bf"/>
-      <stop offset="1" stop-color="#ffffff"/>
-      <animate attributeName="x1" values="-1.2;0.2;-1.2" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="-0.2;1.2;-0.2" dur="7s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.5" stop-color="#2dd4bf"/>
-      <stop offset="1" stop-color="#8b5cf6"/>
-      <animate attributeName="x1" values="-1;0;-1" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0;1;0" dur="5s" repeatCount="indefinite"/>
-    </linearGradient>
-    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/>
-    </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+    <!-- Technical grid: lines every 40px -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22D3EE" stroke-width="1"/>
     </pattern>
-    <filter id="blur45" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="42"/>
-    </filter>
-    <filter id="nameGlow" x="-20%" y="-40%" width="140%" height="180%">
-      <feGaussianBlur stdDeviation="7"/>
-    </filter>
-    <clipPath id="roundClip">
-      <rect width="1200" height="380" rx="24"/>
+    <pattern id="gridDots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="0" cy="0" r="1.6" fill="#22D3EE"/>
+    </pattern>
+
+    <!-- Soft radial glows -->
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.34"/>
+      <stop offset="42%" stop-color="#00363E" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowDeep" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00363E" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="42%" r="78%">
+      <stop offset="58%" stop-color="#0B1120" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.72"/>
+    </radialGradient>
+
+    <!-- Name sheen: mostly white, cyan sweep passing through -->
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+      <stop offset="0%" stop-color="#EEF0FF"/>
+      <stop offset="52%" stop-color="#EEF0FF"/>
+      <stop offset="78%" stop-color="#A2EEFF"/>
+      <stop offset="92%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#EEF0FF"/>
+      <animate attributeName="x1" values="0;-0.85;0" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.15;1" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#A2EEFF"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="sweepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A2EEFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="boxSheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E263B"/>
+      <stop offset="55%" stop-color="#151B2B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="420" rx="24"/>
     </clipPath>
-    <clipPath id="tickerClip">
-      <rect x="0" y="336" width="1200" height="44"/>
+    <clipPath id="roleClip">
+      <rect x="296" y="222" width="856" height="52"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#roundClip)">
-    <rect width="1200" height="380" fill="url(#bg)"/>
+  <g clip-path="url(#bannerClip)">
+    <!-- Canvas -->
+    <rect x="0" y="0" width="1200" height="420" fill="#0B1120"/>
 
-    <!-- aurora mesh, slowly drifting -->
-    <g filter="url(#blur45)">
-      <ellipse cx="250" cy="40" rx="340" ry="170" fill="url(#auroraCyan)">
-        <animate attributeName="cx" values="250;420;250" dur="16s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="40;110;40" dur="16s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="1020" cy="330" rx="360" ry="190" fill="url(#auroraTeal)">
-        <animate attributeName="cx" values="1020;850;1020" dur="18s" repeatCount="indefinite"/>
-        <animate attributeName="cy" values="330;250;330" dur="18s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="760" cy="30" rx="280" ry="150" fill="url(#auroraViolet)">
-        <animate attributeName="cx" values="760;600;760" dur="20s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.8;0.45;0.8" dur="20s" repeatCount="indefinite"/>
-      </ellipse>
-      <ellipse cx="90" cy="350" rx="260" ry="140" fill="url(#auroraViolet)" opacity="0.7">
-        <animate attributeName="cx" values="90;230;90" dur="15s" repeatCount="indefinite"/>
-      </ellipse>
-    </g>
+    <!-- Drifting / pulsing glows -->
+    <circle cx="985" cy="58" r="360" fill="url(#glowCyan)">
+      <animate attributeName="cx" values="985;895;985" keyTimes="0;0.5;1" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="58;118;58" keyTimes="0;0.5;1" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.75;1;0.75" keyTimes="0;0.5;1" dur="6.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="120" cy="405" r="330" fill="url(#glowDeep)">
+      <animate attributeName="cx" values="120;205;120" keyTimes="0;0.5;1" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0.95;0.65" keyTimes="0;0.5;1" dur="8s" repeatCount="indefinite"/>
+    </circle>
 
-    <rect width="1200" height="380" fill="url(#grid)"/>
+    <!-- Technical grid backdrop -->
+    <rect x="0" y="0" width="1200" height="420" fill="url(#grid)" opacity="0.075"/>
+    <rect x="0" y="0" width="1200" height="420" fill="url(#gridDots)" opacity="0.14"/>
 
-    <!-- layered waves -->
-    <g fill="none" stroke-linecap="round">
-      <path d="M-220 300 C 80 244, 280 344, 540 292 S 960 238, 1440 302" stroke="#22d3ee" stroke-opacity="0.28" stroke-width="2">
-        <animateTransform attributeName="transform" type="translate" values="-70 0;70 0;-70 0" dur="11s" repeatCount="indefinite"/>
-      </path>
-      <path d="M-220 326 C 110 276, 320 362, 580 314 S 1000 264, 1440 326" stroke="#2dd4bf" stroke-opacity="0.20" stroke-width="2">
-        <animateTransform attributeName="transform" type="translate" values="60 0;-60 0;60 0" dur="13s" repeatCount="indefinite"/>
-      </path>
-      <path d="M-220 52 C 170 6, 440 100, 740 48 S 1170 2, 1440 56" stroke="#a78bfa" stroke-opacity="0.18" stroke-width="2">
-        <animateTransform attributeName="transform" type="translate" values="-50 0;50 0;-50 0" dur="15s" repeatCount="indefinite"/>
-      </path>
-    </g>
-
-    <!-- constellation -->
-    <g stroke="#67e8f9" stroke-opacity="0.28" stroke-width="1">
-      <path d="M712 96 L782 62 L852 104 L918 70" fill="none">
-        <animate attributeName="stroke-opacity" values="0.12;0.4;0.12" dur="6s" repeatCount="indefinite"/>
-      </path>
-      <path d="M660 238 L736 206 L806 244" fill="none">
-        <animate attributeName="stroke-opacity" values="0.35;0.1;0.35" dur="7s" repeatCount="indefinite"/>
-      </path>
-    </g>
-    <g fill="#cffafe">
-      <circle cx="712" cy="96" r="3"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
-      <circle cx="782" cy="62" r="2.5"><animate attributeName="opacity" values="1;0.3;1" dur="3.8s" repeatCount="indefinite"/></circle>
-      <circle cx="852" cy="104" r="3"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.4s" repeatCount="indefinite"/></circle>
-      <circle cx="660" cy="238" r="2.5"><animate attributeName="opacity" values="0.3;0.9;0.3" dur="4s" repeatCount="indefinite"/></circle>
-      <circle cx="736" cy="206" r="3"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.5s" repeatCount="indefinite"/></circle>
-      <circle cx="806" cy="244" r="2.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.8s" repeatCount="indefinite"/></circle>
-    </g>
-
-    <!-- twinkling sparkles -->
-    <g fill="#ffffff">
-      <path d="M618 66 l3.5 10 10 3.5 -10 3.5 -3.5 10 -3.5 -10 -10 -3.5 10 -3.5 Z">
-        <animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.6s" repeatCount="indefinite"/>
-      </path>
-      <path d="M1136 118 l3 8.5 8.5 3 -8.5 3 -3 8.5 -3 -8.5 -8.5 -3 8.5 -3 Z">
-        <animate attributeName="opacity" values="0.9;0.15;0.9" dur="4.2s" repeatCount="indefinite"/>
-      </path>
-      <path d="M548 286 l2.5 7.5 7.5 2.5 -7.5 2.5 -2.5 7.5 -2.5 -7.5 -7.5 -2.5 7.5 -2.5 Z">
-        <animate attributeName="opacity" values="0.2;0.85;0.2" dur="5s" repeatCount="indefinite"/>
-      </path>
-    </g>
-
-    <!-- light sweep across the whole banner -->
-    <polygon points="-260,0 -60,0 -260,380 -460,380" fill="url(#sweep)">
-      <animateTransform attributeName="transform" type="translate" values="0 0;1900 0;1900 0" keyTimes="0;0.55;1" dur="8s" repeatCount="indefinite"/>
-    </polygon>
-
-    <g font-family="Arial, Helvetica, sans-serif">
-      <!-- top pill -->
-      <rect x="64" y="44" width="472" height="36" rx="18" fill="#ffffff" opacity="0.10"/>
-      <rect x="64" y="44" width="472" height="36" rx="18" fill="none" stroke="#67e8f9" stroke-opacity="0.35"/>
-      <circle cx="90" cy="62" r="6" fill="#2dd4bf">
-        <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="6;7.5;6" dur="2.2s" repeatCount="indefinite"/>
+    <!-- Decorative orbit rings, right side -->
+    <g fill="none" stroke="#2A3040" stroke-width="1">
+      <circle cx="1085" cy="330" r="118" opacity="0.55"/>
+      <circle cx="1085" cy="330" r="82" stroke="#22D3EE" stroke-dasharray="3 9" opacity="0.28">
+        <animateTransform attributeName="transform" type="rotate" from="0 1085 330" to="360 1085 330" dur="46s" repeatCount="indefinite"/>
       </circle>
-      <text x="108" y="68" font-size="16" font-weight="700" letter-spacing="2.5" fill="#cffafe">TANGIER, MOROCCO · OPEN TO WORK</text>
+      <circle cx="1085" cy="330" r="46" opacity="0.45"/>
+    </g>
+    <circle cx="1085" cy="248" r="3.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
 
-      <!-- name with glow + moving gradient -->
-      <text x="64" y="156" font-size="68" font-weight="800" fill="#22d3ee" filter="url(#nameGlow)" opacity="0.35">Ayoub Elfaquihi
-        <animate attributeName="opacity" values="0.22;0.5;0.22" dur="5s" repeatCount="indefinite"/>
-      </text>
-      <text x="64" y="156" font-size="68" font-weight="800" fill="url(#nameGrad)">Ayoub Elfaquihi</text>
-
-      <!-- rotating roles, sliding + fading -->
-      <g font-size="30" font-weight="600" fill="#a5f3fc">
-        <g opacity="1">
-          <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.28;0.34;0.94;1" dur="9s" repeatCount="indefinite"/>
-          <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -16;0 16;0 0" keyTimes="0;0.28;0.34;0.94;1" dur="9s" repeatCount="indefinite"/>
-          <text x="66" y="204">Junior Full-Stack Web Developer</text>
-        </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.39;0.61;0.67;1" dur="9s" repeatCount="indefinite"/>
-          <animateTransform attributeName="transform" type="translate" values="0 16;0 16;0 0;0 0;0 -16;0 16" keyTimes="0;0.33;0.39;0.61;0.67;1" dur="9s" repeatCount="indefinite"/>
-          <text x="66" y="204">Mobile Developer · Kotlin &amp; Android</text>
-        </g>
-        <g opacity="0">
-          <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.72;0.94;1" dur="9s" repeatCount="indefinite"/>
-          <animateTransform attributeName="transform" type="translate" values="0 16;0 16;0 0;0 0;0 -16" keyTimes="0;0.66;0.72;0.94;1" dur="9s" repeatCount="indefinite"/>
-          <text x="66" y="204">Event Deputy Leader · SOLIWAYS &amp; IT Wave</text>
-        </g>
-      </g>
-
-      <!-- animated accent line -->
-      <rect x="66" y="226" width="180" height="5" rx="2.5" fill="url(#accent)">
-        <animate attributeName="width" values="110;230;110" dur="6s" repeatCount="indefinite"/>
+    <!-- Light sweep -->
+    <g opacity="0.9">
+      <rect x="-340" y="-80" width="300" height="600" fill="url(#sweepGrad)" transform="rotate(18 0 210)">
+        <animateTransform attributeName="transform" type="translate" values="-260 0;1620 0;1620 0" keyTimes="0;0.62;1" dur="7.5s" repeatCount="indefinite" additive="sum"/>
       </rect>
+    </g>
 
-      <text x="66" y="268" font-size="21" fill="#e2e8f0">Building practical products with real impact in Morocco.</text>
-      <text x="66" y="300" font-size="18" fill="#94a3b8">Solicode Tanger graduate · Agile/Scrum · Design Thinking</text>
+    <!-- Sparkles -->
+    <g fill="#A2EEFF">
+      <path d="M742 74l2.4 7 7 2.4-7 2.4L742 93l-2.4-7.2-7-2.4 7-2.4z">
+        <animate attributeName="opacity" values="0.1;0.95;0.1" dur="3.6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M1118 168l2 5.8 5.8 2-5.8 2-2 5.8-2-5.8-5.8-2 5.8-2z">
+        <animate attributeName="opacity" values="0.85;0.12;0.85" dur="4.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M392 356l1.8 5.2 5.2 1.8-5.2 1.8-1.8 5.2-1.8-5.2-5.2-1.8 5.2-1.8z">
+        <animate attributeName="opacity" values="0.12;0.8;0.12" dur="5.1s" begin="-1.7s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="660" cy="118" r="2.2">
+        <animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.9s" begin="-0.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1012" cy="352" r="2.4" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.9;0.18;0.9" dur="3.8s" begin="-2.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="300" cy="66" r="2" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.18;0.85;0.18" dur="4.7s" begin="-1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="876" cy="300" r="1.8">
+        <animate attributeName="opacity" values="0.12;0.75;0.12" dur="3.4s" begin="-2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
 
-      <!-- orbit rings around the monogram -->
-      <g fill="none">
-        <circle cx="992" cy="152" r="132" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 10">
-          <animateTransform attributeName="transform" type="rotate" from="0 992 152" to="360 992 152" dur="26s" repeatCount="indefinite"/>
-        </circle>
-        <circle cx="992" cy="152" r="108" stroke="#2dd4bf" stroke-opacity="0.30" stroke-width="1.5" stroke-dasharray="26 14">
-          <animateTransform attributeName="transform" type="rotate" from="360 992 152" to="0 992 152" dur="19s" repeatCount="indefinite"/>
-        </circle>
+    <!-- ================= AF monogram ================= -->
+    <g>
+      <!-- halo behind the box -->
+      <rect x="56" y="96" width="228" height="228" rx="42" fill="#00363E" opacity="0.35">
+        <animate attributeName="opacity" values="0.22;0.45;0.22" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="64" y="104" width="212" height="212" rx="34" fill="url(#boxSheen)" stroke="#2A3040" stroke-width="1.5"/>
+      <rect x="76" y="116" width="188" height="188" rx="26" fill="none" stroke="#22D3EE" stroke-width="1" opacity="0.14"/>
+
+      <!-- technical corner ticks -->
+      <g fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" opacity="0.9">
+        <path d="M64 140v-22a14 14 0 0 1 14-14h22"/>
+        <path d="M240 104h22a14 14 0 0 1 14 14v22"/>
+        <path d="M276 280v22a14 14 0 0 1-14 14h-22"/>
+        <path d="M100 316H78a14 14 0 0 1-14-14v-22"/>
       </g>
-      <circle r="5" fill="#22d3ee">
-        <animateMotion dur="9s" repeatCount="indefinite" path="M860 152 a132 132 0 1 1 264 0 a132 132 0 1 1 -264 0"/>
-        <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/>
-      </circle>
-      <circle r="4" fill="#a78bfa">
-        <animateMotion dur="13s" repeatCount="indefinite" path="M1100 152 a108 108 0 1 0 -216 0 a108 108 0 1 0 216 0"/>
-      </circle>
 
-      <!-- glass monogram card, floating -->
+      <!-- A in cyan strokes -->
+      <g fill="none" stroke="#22D3EE" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M94 258L130 158L166 258" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+          <animate attributeName="stroke-dashoffset" values="100;0" keyTimes="0;1" dur="1.5s" fill="freeze"/>
+        </path>
+        <path d="M110 220H150" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+          <animate attributeName="stroke-dashoffset" values="100;0" keyTimes="0;1" begin="0.55s" dur="0.7s" fill="freeze"/>
+        </path>
+      </g>
+      <!-- F in white strokes -->
+      <g fill="none" stroke="#EEF0FF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M190 258V158H238" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+          <animate attributeName="stroke-dashoffset" values="100;0" keyTimes="0;1" begin="0.3s" dur="1.3s" fill="freeze"/>
+        </path>
+        <path d="M190 206H226" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+          <animate attributeName="stroke-dashoffset" values="100;0" keyTimes="0;1" begin="0.95s" dur="0.6s" fill="freeze"/>
+        </path>
+      </g>
+      <!-- accent dot -->
+      <circle cx="238" cy="258" r="6" fill="#22D3EE">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="5.2;6.6;5.2" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ================= Floating chips (top right) ================= -->
+    <g font-family="'Cascadia Code','JetBrains Mono',Consolas,'SF Mono',monospace" font-size="12" letter-spacing="1">
       <g>
-        <animateTransform attributeName="transform" type="translate" values="0 5;0 -5;0 5" dur="5.5s" repeatCount="indefinite"/>
-        <rect x="912" y="72" width="160" height="160" rx="38" fill="url(#glass)"/>
-        <rect x="912" y="72" width="160" height="160" rx="38" fill="none" stroke="url(#accent)" stroke-width="2"/>
-        <text x="992" y="152" text-anchor="middle" font-size="58" font-weight="800" fill="#ffffff">AF</text>
-        <text x="992" y="190" text-anchor="middle" font-size="25" font-weight="700" fill="#67e8f9">&lt;/&gt;</text>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" keyTimes="0;0.5;1" dur="4s" repeatCount="indefinite"/>
+        <rect x="834" y="42" width="156" height="36" rx="18" fill="#151B2B" stroke="#2A3040" stroke-width="1.2"/>
+        <circle cx="854" cy="60" r="4" fill="#22D3EE">
+          <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="866" y="64.5" fill="#A2EEFF">SOLIWAYS 2027</text>
       </g>
-
-      <!-- floating glass chips -->
-      <g font-size="15" font-weight="700">
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="0 4;0 -6;0 4" dur="6s" repeatCount="indefinite"/>
-          <rect x="742" y="46" width="176" height="36" rx="18" fill="url(#glass)" stroke="#67e8f9" stroke-opacity="0.45"/>
-          <circle cx="764" cy="64" r="5" fill="#22d3ee"/>
-          <text x="778" y="70" fill="#e0f2fe">SOLIWAYS 2027</text>
-        </g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="0 -5;0 5;0 -5" dur="7s" repeatCount="indefinite"/>
-          <rect x="1018" y="262" width="154" height="36" rx="18" fill="url(#glass)" stroke="#2dd4bf" stroke-opacity="0.45"/>
-          <circle cx="1040" cy="280" r="5" fill="#2dd4bf"/>
-          <text x="1054" y="286" fill="#e0f2fe">IT WAVE 2026</text>
-        </g>
-        <g>
-          <animateTransform attributeName="transform" type="translate" values="0 5;0 -4;0 5" dur="6.5s" repeatCount="indefinite"/>
-          <rect x="724" y="282" width="168" height="36" rx="18" fill="url(#glass)" stroke="#a78bfa" stroke-opacity="0.45"/>
-          <circle cx="746" cy="300" r="5" fill="#a78bfa"/>
-          <text x="760" y="306" fill="#e0f2fe">LARAVEL · KOTLIN</text>
-        </g>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 -5;0 1;0 -5" keyTimes="0;0.5;1" dur="4.6s" begin="-1.5s" repeatCount="indefinite"/>
+        <rect x="1002" y="42" width="150" height="36" rx="18" fill="#151B2B" stroke="#2A3040" stroke-width="1.2"/>
+        <circle cx="1022" cy="60" r="4" fill="#EEF0FF">
+          <animate attributeName="opacity" values="1;0.4;1" dur="2.9s" begin="-1s" repeatCount="indefinite"/>
+        </circle>
+        <text x="1034" y="64.5" fill="#EEF0FF">IT WAVE 2026</text>
       </g>
     </g>
 
-    <!-- scrolling stack ticker -->
-    <g clip-path="url(#tickerClip)">
-      <rect x="0" y="336" width="1200" height="44" fill="#020617" opacity="0.45"/>
-      <rect x="0" y="336" width="1200" height="2" fill="url(#accent)"/>
-      <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#a5f3fc" opacity="0.9">
-        <animateTransform attributeName="transform" type="translate" values="0 0;-1280 0" dur="20s" repeatCount="indefinite"/>
-        <text x="64" y="365" textLength="1280" lengthAdjust="spacingAndGlyphs">LARAVEL ✦ PHP ✦ MYSQL ✦ KOTLIN ✦ ANDROID ✦ ALPINE.JS ✦ TAILWIND CSS ✦ PRELINE UI ✦ WORDPRESS ✦ AGILE / SCRUM ✦</text>
-        <text x="1344" y="365" textLength="1280" lengthAdjust="spacingAndGlyphs">LARAVEL ✦ PHP ✦ MYSQL ✦ KOTLIN ✦ ANDROID ✦ ALPINE.JS ✦ TAILWIND CSS ✦ PRELINE UI ✦ WORDPRESS ✦ AGILE / SCRUM ✦</text>
+    <!-- ================= Text block ================= -->
+    <!-- Mono eyebrow -->
+    <text x="302" y="132" font-family="'Cascadia Code','JetBrains Mono',Consolas,'SF Mono',monospace" font-size="16" letter-spacing="2.4" fill="#22D3EE">@elfaquihiayoub · Tangier, Morocco</text>
+
+    <!-- Name -->
+    <text x="300" y="206" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-1.6" fill="url(#nameGrad)">Ayoub Elfaquihi</text>
+
+    <!-- Cursor / bar accent for the rotating role -->
+    <rect x="302" y="232" width="5" height="36" rx="2.5" fill="#22D3EE">
+      <animate attributeName="opacity" values="1;0.25;1" keyTimes="0;0.5;1" dur="1.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Rotating roles: 9s cycle, 3s each, slide-up + fade, one visible at a time -->
+    <g clip-path="url(#roleClip)" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="600" letter-spacing="-0.2" fill="#A2EEFF">
+      <!-- Role 1: 0s–3s -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.283;0.333;1" dur="9s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 20;0 0;0 0;0 -20;0 -20" keyTimes="0;0.05;0.283;0.333;1" calcMode="spline" keySplines="0.2 0 0 1;0 0 1 1;0.4 0 1 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+        <text x="324" y="260">Junior Full-Stack Web Developer</text>
+      </g>
+      <!-- Role 2: 3s–6s -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.333;0.383;0.617;0.667;1" dur="9s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 20;0 20;0 0;0 0;0 -20;0 -20" keyTimes="0;0.333;0.383;0.617;0.667;1" calcMode="spline" keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.4 0 1 1;0 0 1 1" dur="9s" repeatCount="indefinite"/>
+        <text x="324" y="260">Mobile Developer · Kotlin &amp; Android</text>
+      </g>
+      <!-- Role 3: 6s–9s -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.667;0.717;0.95;1" dur="9s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="translate" values="0 20;0 20;0 0;0 0;0 -20" keyTimes="0;0.667;0.717;0.95;1" calcMode="spline" keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.4 0 1 1" dur="9s" repeatCount="indefinite"/>
+        <text x="324" y="260">Event Deputy Leader · SOLIWAYS &amp; IT Wave</text>
       </g>
     </g>
+
+    <!-- Tagline -->
+    <text x="302" y="318" font-family="Inter,'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="500" letter-spacing="0.4" fill="#A5ABBF">Think<tspan fill="#22D3EE">.</tspan> Build<tspan fill="#22D3EE">.</tspan> Deliver<tspan fill="#22D3EE">.</tspan></text>
+
+    <!-- Divider with travelling accent -->
+    <rect x="302" y="344" width="420" height="1.5" fill="#2A3040"/>
+    <rect x="302" y="343.2" width="110" height="3" rx="1.5" fill="#22D3EE" opacity="0.9">
+      <animate attributeName="x" values="302;612;302" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;0.95;0.35" keyTimes="0;0.5;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Vignette + frame -->
+    <rect x="0" y="0" width="1200" height="420" fill="url(#vignette)" pointer-events="none"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="23.5" fill="none" stroke="#2A3040" stroke-width="1.5"/>
+    <rect x="120" y="417.5" width="960" height="2.5" fill="url(#accentLine)" opacity="0.85"/>
   </g>
 </svg>
