@@ -40,6 +40,8 @@ Beyond code, I help lead tech events in Tangier. As an **Event Deputy Leader**, 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <sub><code>TECH EVENT LEADERSHIP</code></sub> <img src="https://img.shields.io/badge/2027-00363E?style=flat-square" alt="2027" height="20" align="middle" />
+      <br/><br/>
       <a href="https://www.soli-ways.online/en"><b>SOLIWAYS 2027</b></a>
       <br/>
       Role: <b>Event Deputy Leader</b>
@@ -47,6 +49,8 @@ Beyond code, I help lead tech events in Tangier. As an **Event Deputy Leader**, 
       Four-day IT event and web hackathon at SOLICODE Tangier — workshops, a jobs & internships forum, talks, and a team hackathon.
     </td>
     <td width="50%" valign="top">
+      <sub><code>TECH EVENT LEADERSHIP</code></sub> <img src="https://img.shields.io/badge/2026-00363E?style=flat-square" alt="2026" height="20" align="middle" />
+      <br/><br/>
       <a href="https://www.it-wave.online"><b>IT Wave 2026</b></a>
       <br/>
       Role: <b>Event Deputy Leader</b>
