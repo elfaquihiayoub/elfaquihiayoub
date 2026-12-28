@@ -17,7 +17,7 @@
 <a href="mailto:elfaquihi.ayoub@gmail.com">
   <img src="https://img.shields.io/badge/Email-elfaquihi.ayoub%40gmail.com-1E263B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ayoub Elfaquihi" />
 </a>
-<a href="https://www.linkedin.com/in/ayoub-fh-8ba568374/">
+<a href="https://www.linkedin.com/in/ayoub-elfaquihi-8ba568374/">
   <img src="https://img.shields.io/badge/LinkedIn-AYOUB_FH-22D3EE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: AYOUB FH" />
 </a>
 
