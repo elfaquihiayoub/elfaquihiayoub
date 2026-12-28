@@ -110,11 +110,71 @@ Beyond code, I help lead tech events in Tangier. As an **Event Deputy Leader**, 
 
 ### Featured projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| **[Blog des Lauréats](https://github.com/elfaquihiayoub/blog-des-laureats)** | Platform where verified Solicode graduates share their experience, learners find guidance for internships and jobs, and recruiters discover talent. Built sprint by sprint with a full Scrum backlog. | Laravel · Alpine.js · Tailwind CSS · MySQL |
-| **[Library Management System](https://github.com/elfaquihiayoub/mobile-projet-fil-rouge)** | Admin dashboard for a library: members, shelves, books, loans and returns, with business rules like max 3 books per member and no double loans. Latest version framed in Sprint 0 with Laravel and Alpine.js. | Laravel · Alpine.js · Tailwind CSS · Preline UI · MySQL |
-| **[Hidden Spots Finder](https://github.com/elfaquihiayoub/hidden-spots)** | Community app to discover and share lesser-known places in Morocco: publish spots with photos and coordinates, live search, favorites and star reviews. Upgraded with a modern UI and professional documentation. | Native PHP OOP · MySQL · Tailwind CSS · Preline UI |
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/elfaquihiayoub/blog-des-laureats">
+        <img src="./assets/project-blog.svg" width="100%" alt="Blog des Lauréats — Graduates share. Learners grow." />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/elfaquihiayoub/blog-des-laureats"><b>Blog des Lauréats</b></a>
+      <br/>
+      <img src="https://img.shields.io/badge/Status-In_progress_·_Sprint_1-818cf8?style=flat-square" alt="Status: in progress, Sprint 1" />
+      <br/><br/>
+      Verified Solicode graduates share their experience, learners find guidance for internships and jobs, and recruiters discover talent.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=white" alt="Alpine.js" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <br/><br/>
+      <a href="https://github.com/elfaquihiayoub/blog-des-laureats">
+        <img src="https://img.shields.io/badge/View_repo-→-1e3a5f?style=for-the-badge&logo=github&logoColor=white" alt="View Blog des Lauréats repository" />
+      </a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/elfaquihiayoub/mobile-projet-fil-rouge">
+        <img src="./assets/project-library.svg" width="100%" alt="Library Management — Members, books, loans, in control." />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/elfaquihiayoub/mobile-projet-fil-rouge"><b>Library Management System</b></a>
+      <br/>
+      <img src="https://img.shields.io/badge/Status-Sprint_0_framed_·_Laravel_version-38bdf8?style=flat-square" alt="Status: Sprint 0 framed, Laravel version" />
+      <br/><br/>
+      Library admin dashboard for members, shelves, books, loans and returns — max 3 books per member, no double loans.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=white" alt="Alpine.js" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Preline_UI-2563EB?style=flat-square" alt="Preline UI" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <br/><br/>
+      <a href="https://github.com/elfaquihiayoub/mobile-projet-fil-rouge">
+        <img src="https://img.shields.io/badge/View_repo-→-1e3a5f?style=for-the-badge&logo=github&logoColor=white" alt="View Library Management System repository" />
+      </a>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <a href="https://github.com/elfaquihiayoub/hidden-spots">
+        <img src="./assets/project-hidden-spots.svg" width="100%" alt="Hidden Spots Finder — Places only locals know." />
+      </a>
+      <br/><br/>
+      <a href="https://github.com/elfaquihiayoub/hidden-spots"><b>Hidden Spots Finder</b></a>
+      <br/>
+      <img src="https://img.shields.io/badge/Status-Complete_app_·_upgraded_UI-0f766e?style=flat-square" alt="Status: complete app, upgraded UI" />
+      <br/><br/>
+      Discover and share lesser-known places in Morocco: publish spots with photos and coordinates, live search, favorites, star reviews.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Native_PHP_OOP-777BB4?style=flat-square&logo=php&logoColor=white" alt="Native PHP OOP" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Preline_UI-2563EB?style=flat-square" alt="Preline UI" />
+      <br/><br/>
+      <a href="https://github.com/elfaquihiayoub/hidden-spots">
+        <img src="https://img.shields.io/badge/View_repo-→-1e3a5f?style=for-the-badge&logo=github&logoColor=white" alt="View Hidden Spots Finder repository" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### How I work
 

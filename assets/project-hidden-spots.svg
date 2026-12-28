@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" aria-label="Hidden Spots Finder — Places only locals know.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1226"/>
+      <stop offset="0.55" stop-color="#0e1a3a"/>
+      <stop offset="1" stop-color="#0a1020"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="0.55" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+      <animate attributeName="x1" values="0;0.25;0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;1.25;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect width="800" height="360" rx="24"/></clipPath>
+      <filter id="textShadow" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#020617" flood-opacity="0.45"/></filter>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="800" height="360" fill="url(#bg)"/>
+    <circle cx="660" cy="60" r="240" fill="url(#glow)">
+      <animate attributeName="cx" values="660;610;660" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;110;60" dur="9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="330" r="190" fill="url(#glow)" opacity="0.6">
+      <animate attributeName="cx" values="90;140;90" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <!-- dotted grid -->
+    <g fill="#ffffff" opacity="0.10">
+      <circle cx="520" cy="36" r="2.2"/><circle cx="520" cy="72" r="2.2"/><circle cx="520" cy="108" r="2.2"/><circle cx="520" cy="144" r="2.2"/><circle cx="520" cy="180" r="2.2"/><circle cx="556" cy="36" r="2.2"/><circle cx="556" cy="72" r="2.2"/><circle cx="556" cy="108" r="2.2"/><circle cx="556" cy="144" r="2.2"/><circle cx="556" cy="180" r="2.2"/><circle cx="592" cy="36" r="2.2"/><circle cx="592" cy="72" r="2.2"/><circle cx="592" cy="108" r="2.2"/><circle cx="592" cy="144" r="2.2"/><circle cx="592" cy="180" r="2.2"/><circle cx="628" cy="36" r="2.2"/><circle cx="628" cy="72" r="2.2"/><circle cx="628" cy="108" r="2.2"/><circle cx="628" cy="144" r="2.2"/><circle cx="628" cy="180" r="2.2"/><circle cx="664" cy="36" r="2.2"/><circle cx="664" cy="72" r="2.2"/><circle cx="664" cy="108" r="2.2"/><circle cx="664" cy="144" r="2.2"/><circle cx="664" cy="180" r="2.2"/><circle cx="700" cy="36" r="2.2"/><circle cx="700" cy="72" r="2.2"/><circle cx="700" cy="108" r="2.2"/><circle cx="700" cy="144" r="2.2"/><circle cx="700" cy="180" r="2.2"/><circle cx="736" cy="36" r="2.2"/><circle cx="736" cy="72" r="2.2"/><circle cx="736" cy="108" r="2.2"/><circle cx="736" cy="144" r="2.2"/><circle cx="736" cy="180" r="2.2"/><circle cx="772" cy="36" r="2.2"/><circle cx="772" cy="72" r="2.2"/><circle cx="772" cy="108" r="2.2"/><circle cx="772" cy="144" r="2.2"/><circle cx="772" cy="180" r="2.2"/>
+    </g>
+    
+    <g transform="translate(640,185)">
+      <g fill="none" stroke="#2dd4bf" stroke-opacity="0.35">
+        <ellipse cx="0" cy="105" rx="118" ry="30"/>
+        <ellipse cx="0" cy="105" rx="82" ry="20" stroke-opacity="0.5"/>
+        <ellipse cx="0" cy="105" rx="46" ry="11" stroke-opacity="0.7"/>
+      </g>
+      <path d="M-120,60 Q-60,10 0,55 T120,30" fill="none" stroke="#fbbf24" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" opacity="0.9"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="4.5s" repeatCount="indefinite"/>
+        <path d="M0,92 C-52,34 -64,8 -64,-22 A64,64 0 1 1 64,-22 C64,8 52,34 0,92 Z" fill="url(#accent)"/>
+        <circle cx="0" cy="-24" r="27" fill="#0b1226"/>
+        <circle cx="0" cy="-24" r="27" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="3"/>
+        <circle cx="0" cy="-24" r="10" fill="#f8fafc"/>
+      </g>
+    </g>
+    <rect x="48" y="86" width="64" height="7" rx="3.5" fill="url(#accent)"/>
+    <text x="48" y="72" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="6" fill="#2dd4bf">FEATURED PROJECT</text>
+    <text x="48" y="202" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1" fill="#f8fafc" filter="url(#textShadow)">Hidden Spots</text><text x="48" y="266" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1" fill="#f8fafc" filter="url(#textShadow)">Finder</text>
+    <text x="48" y="326" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="0.2" fill="#cbd5e1" opacity="0.92">Places only locals know.</text>
+    <rect x="0" y="352" width="800" height="8" fill="url(#accent)"/>
+  </g>
+</svg>
